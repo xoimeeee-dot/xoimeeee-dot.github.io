@@ -1,0 +1,42 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  text-align: center;
+  background: #fff;
+}
+
+header {
+  background: #fff2e6;
+  padding: 60px 20px;
+}
+
+h1 {
+  color: #d62828;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 12px 22px;
+  background: #d62828;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+}
+
+section {
+  padding: 40px 20px;
+}
+
+.product {
+  border: 1px solid #ddd;
+  margin: 20px;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+footer {
+  background: #eee;
+  padding: 20px;
+  margin-top: 40px;
+}
